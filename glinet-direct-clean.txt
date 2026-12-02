@@ -6242,3 +6242,16 @@ hdslb.com
 biliapi.net
 biliapi.com
 b23.tv
+qq.com
+mail.qq.com
+exmail.qq.com
+tencent.com
+qpic.cn
+gtimg.com
+qlogo.cn
+163.com
+126.com
+yeah.net
+netease.com
+126.net
+163yun.com
